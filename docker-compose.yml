@@ -1,0 +1,49 @@
+version: '3.8'
+
+services:
+  mongodb:
+    image: mongo:latest
+    container_name: society_tracker_db
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+    networks:
+      - society_network
+
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    container_name: society_tracker_backend
+    ports:
+      - "5000:5000"
+    environment:
+      - PORT=5000
+      - MONGO_URI=mongodb://mongodb:27017/society-tracker
+      - JWT_ACCESS_SECRET=docker_jwt_access_secret_999!@#
+      - JWT_REFRESH_SECRET=docker_jwt_refresh_secret_888!@#
+      - NODE_ENV=production
+    depends_on:
+      - mongodb
+    networks:
+      - society_network
+
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+    container_name: society_tracker_frontend
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+    networks:
+      - society_network
+
+volumes:
+  mongo_data:
+
+networks:
+  society_network:
+    driver: bridge

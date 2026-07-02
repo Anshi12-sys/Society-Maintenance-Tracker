@@ -1,0 +1,481 @@
+[2026-06-30 13:40:59:4059] [[31merror[39m]: [31mError: Not authorized to access this route[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/middlewares/authMiddleware.js:22:17[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at Function.handle (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-06-30 13:40:59:4059] [[31merror[39m]: [31mError: Not authorized to access this route[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/middlewares/authMiddleware.js:22:17[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at Function.handle (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-06-30 13:40:59:4059] [[31merror[39m]: [31mError: Refresh token is required[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/controllers/authController.js:331:17[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at Function.handle (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-06-30 13:40:59:4059] [[31merror[39m]: [31mError: Refresh token is required[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/controllers/authController.js:331:17[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at Function.handle (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-06-30 14:03:59:359] [[31merror[39m]: [31mError: Not authorized to access this route[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/middlewares/authMiddleware.js:22:17[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at Function.handle (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-06-30 14:03:59:359] [[31merror[39m]: [31mError: Not authorized to access this route[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/middlewares/authMiddleware.js:22:17[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at Function.handle (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-06-30 14:03:59:359] [[31merror[39m]: [31mError: Refresh token is required[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/controllers/authController.js:331:17[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at Function.handle (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-06-30 14:03:59:359] [[31merror[39m]: [31mError: Refresh token is required[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/controllers/authController.js:331:17[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at Function.handle (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-06-30 14:05:21:521] [[31merror[39m]: [31mError: Invalid credentials[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/controllers/authController.js:95:17[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[2026-06-30 14:05:21:521] [[31merror[39m]: [31mError: Refresh token is required[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/controllers/authController.js:331:17[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at Function.handle (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-06-30 14:06:50:650] [[31merror[39m]: [31mError: Invalid credentials[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/controllers/authController.js:95:17[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[2026-06-30 14:06:50:650] [[31merror[39m]: [31mError: Refresh token is required[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/controllers/authController.js:331:17[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at Function.handle (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-06-30 14:06:59:659] [[31merror[39m]: [31mError: Invalid credentials[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/controllers/authController.js:95:17[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[2026-06-30 14:06:59:659] [[31merror[39m]: [31mError: Refresh token is required[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/controllers/authController.js:331:17[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at Function.handle (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-06-30 15:00:22:022] [[31merror[39m]: [31mError: Not authorized to access this route[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/Society%20Maintenance/anti_gravity_workspace/backend/middlewares/authMiddleware.js:22:17[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/Society%20Maintenance/anti_gravity_workspace/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at router.handle (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-06-30 15:00:22:022] [[31merror[39m]: [31mError: Not authorized to access this route[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/Society%20Maintenance/anti_gravity_workspace/backend/middlewares/authMiddleware.js:22:17[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/Society%20Maintenance/anti_gravity_workspace/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at router.handle (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-06-30 22:59:26:5926] [[31merror[39m]: [31mError: Not authorized to access this route[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/authMiddleware.js:22:17[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at router.handle (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-06-30 22:59:26:5926] [[31merror[39m]: [31mError: Not authorized to access this route[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/authMiddleware.js:22:17[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at router.handle (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-06-30 22:59:26:5926] [[31merror[39m]: [31mError: Refresh token is required[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/controllers/authController.js:331:17[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at router.handle (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-06-30 22:59:26:5926] [[31merror[39m]: [31mError: Refresh token is required[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/controllers/authController.js:331:17[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at router.handle (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-06-30 23:50:06:506] [[31merror[39m]: [31mError: Not authorized to access this route[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/authMiddleware.js:22:17[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at router.handle (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-06-30 23:50:06:506] [[31merror[39m]: [31mError: Not authorized to access this route[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/authMiddleware.js:22:17[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at router.handle (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-06-30 23:50:06:506] [[31merror[39m]: [31mError: Invalid refresh token[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/controllers/authController.js:339:19[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)[39m
+[2026-06-30 23:50:06:506] [[31merror[39m]: [31mError: Invalid refresh token[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/controllers/authController.js:339:19[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)[39m
+[2026-06-30 23:50:31:5031] [[31merror[39m]: [31mError: Invalid credentials[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/controllers/authController.js:95:17[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)[39m
+[2026-06-30 23:50:31:5031] [[31merror[39m]: [31mError: Invalid refresh token[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/controllers/authController.js:339:19[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)[39m
+[2026-07-01 10:09:56:956] [[31merror[39m]: [31mError: Not authorized to access this route[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/authMiddleware.js:22:17[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at router.handle (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-07-01 10:09:56:956] [[31merror[39m]: [31mError: Not authorized to access this route[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/authMiddleware.js:22:17[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at router.handle (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-07-01 10:09:56:956] [[31merror[39m]: [31mError: Invalid refresh token[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/controllers/authController.js:339:19[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)[39m
+[2026-07-01 10:09:56:956] [[31merror[39m]: [31mError: Invalid refresh token[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/controllers/authController.js:339:19[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)[39m
+[2026-07-01 10:11:07:117] [[31merror[39m]: [31mError: Invalid credentials[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/controllers/authController.js:95:17[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)[39m
+[2026-07-01 10:11:07:117] [[31merror[39m]: [31mError: Invalid refresh token[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/controllers/authController.js:339:19[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)[39m
+[2026-07-01 10:29:07:297] [[31merror[39m]: [31mError: Not authorized to access this route[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/authMiddleware.js:22:17[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at router.handle (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/node_modules/express-rate-limit/dist/index.mjs:779:7[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)[39m
+[2026-07-01 10:57:18:5718] [[31merror[39m]: [31mError: Not authorized to access this route[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/authMiddleware.js:22:17[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at router.handle (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/node_modules/express-rate-limit/dist/index.mjs:779:7[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)[39m
+[2026-07-02 00:36:04:364] [[31merror[39m]: [31mError: Not authorized to access this route[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/authMiddleware.js:22:17[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at router.handle (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-07-02 00:36:04:364] [[31merror[39m]: [31mError: Not authorized to access this route[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/authMiddleware.js:22:17[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at router.handle (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-07-02 00:36:04:364] [[31merror[39m]: [31mError: Invalid refresh token[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/controllers/authController.js:339:19[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)[39m
+[2026-07-02 00:36:04:364] [[31merror[39m]: [31mError: Invalid refresh token[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/controllers/authController.js:339:19[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)[39m
+[2026-07-02 00:51:47:5147] [[31merror[39m]: [31mError: Not authorized to access this route[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/authMiddleware.js:22:17[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at router.handle (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/node_modules/express-rate-limit/dist/index.mjs:779:7[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)[39m

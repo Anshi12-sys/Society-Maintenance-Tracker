@@ -1,0 +1,835 @@
+[2026-06-30 13:11:24:1124] [[32minfo[39m]: [32mMongoDB Connected: 127.0.0.1[39m
+[2026-06-30 13:11:24:1124] [[32minfo[39m]: [32mClearing database collections...[39m
+[2026-06-30 13:11:24:1124] [[32minfo[39m]: [32mDatabase cleared. Starting seed process...[39m
+[2026-06-30 13:11:24:1124] [[32minfo[39m]: [32mSeeding default Settings...[39m
+[2026-06-30 13:11:24:1124] [[32minfo[39m]: [32mSeeded 4 system settings.[39m
+[2026-06-30 13:11:24:1124] [[32minfo[39m]: [32mSeeding complaint Categories...[39m
+[2026-06-30 13:11:24:1124] [[32minfo[39m]: [32mSeeded 5 categories.[39m
+[2026-06-30 13:11:24:1124] [[32minfo[39m]: [32mSeeding Admins...[39m
+[2026-06-30 13:11:25:1125] [[32minfo[39m]: [32mSeeded 2 administrators.[39m
+[2026-06-30 13:11:25:1125] [[32minfo[39m]: [32mSeeding Residents...[39m
+[2026-06-30 13:11:25:1125] [[32minfo[39m]: [32mSeeded 3 residents.[39m
+[2026-06-30 13:11:25:1125] [[32minfo[39m]: [32mSeeding Staff Users & profiles...[39m
+[2026-06-30 13:11:25:1125] [[32minfo[39m]: [32mSeeded 5 staff specialty profiles.[39m
+[2026-06-30 13:11:25:1125] [[32minfo[39m]: [32mSeeding initial Notices...[39m
+[2026-06-30 13:11:25:1125] [[32minfo[39m]: [32mSeeded 2 notices.[39m
+[2026-06-30 13:11:25:1125] [[32minfo[39m]: [32mSeeding initial Complaints...[39m
+[2026-06-30 13:11:25:1125] [[32minfo[39m]: [32mSeeded 2 complaints and history records.[39m
+[2026-06-30 13:37:00:370] [[32minfo[39m]: [32mMongoDB Connected: 127.0.0.1[39m
+[2026-06-30 13:37:00:370] [[32minfo[39m]: [32mClearing database collections...[39m
+[2026-06-30 13:37:00:370] [[32minfo[39m]: [32mDatabase cleared. Starting seed process...[39m
+[2026-06-30 13:37:00:370] [[32minfo[39m]: [32mSeeding default Settings...[39m
+[2026-06-30 13:37:00:370] [[32minfo[39m]: [32mSeeded 4 system settings.[39m
+[2026-06-30 13:37:00:370] [[32minfo[39m]: [32mSeeding complaint Categories...[39m
+[2026-06-30 13:37:00:370] [[32minfo[39m]: [32mSeeded 5 categories.[39m
+[2026-06-30 13:37:00:370] [[32minfo[39m]: [32mSeeding Admins...[39m
+[2026-06-30 13:37:00:370] [[32minfo[39m]: [32mSeeded 2 administrators.[39m
+[2026-06-30 13:37:00:370] [[32minfo[39m]: [32mSeeding Residents...[39m
+[2026-06-30 13:37:01:371] [[32minfo[39m]: [32mSeeded 3 residents.[39m
+[2026-06-30 13:37:01:371] [[32minfo[39m]: [32mSeeding Staff Users & profiles...[39m
+[2026-06-30 13:37:01:371] [[32minfo[39m]: [32mSeeded 5 staff specialty profiles.[39m
+[2026-06-30 13:37:01:371] [[32minfo[39m]: [32mSeeding initial Notices...[39m
+[2026-06-30 13:37:01:371] [[32minfo[39m]: [32mSeeded 2 notices.[39m
+[2026-06-30 13:37:01:371] [[32minfo[39m]: [32mSeeding initial Complaints...[39m
+[2026-06-30 13:37:01:371] [[32minfo[39m]: [32mSeeded 2 complaints and history records.[39m
+[2026-06-30 13:37:59:3759] [[33mwarn[39m]: [33mCloudinary credentials missing or mock. Falling back to local disk storage in ./uploads[39m
+[2026-06-30 13:38:02:382] [[32minfo[39m]: [32mSLA Check Cron Job Scheduled.[39m
+[2026-06-30 13:38:02:382] [[32minfo[39m]: [32mServer running in development mode on port 5000[39m
+[2026-06-30 13:38:02:382] [[32minfo[39m]: [32mMongoDB Connected: 127.0.0.1[39m
+[2026-06-30 13:40:59:4059] [[31merror[39m]: [31mError: Not authorized to access this route[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/middlewares/authMiddleware.js:22:17[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at Function.handle (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-06-30 13:40:59:4059] [[31merror[39m]: [31mError: Not authorized to access this route[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/middlewares/authMiddleware.js:22:17[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at Function.handle (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-06-30 13:40:59:4059] [[31merror[39m]: [31mError: Refresh token is required[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/controllers/authController.js:331:17[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at Function.handle (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-06-30 13:40:59:4059] [[31merror[39m]: [31mError: Refresh token is required[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/controllers/authController.js:331:17[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at Function.handle (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-06-30 13:43:19:4319] [[32minfo[39m]: [32m[MOCK EMAIL SENT][39m
+[32m      TO: av6583433@gmail.com[39m
+[32m      SUBJECT: Verify Your Email Address - Society Tracker[39m
+[32m      BODY (HTML): [39m
+[32m    <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px; border: 1px solid #e0e0e0; border-radius: 8px;">[39m
+[32m      <h2 style="color: #4A90E2; text-align: center;">Welcome to Society Maintenance Tracker</h2>[39m
+[32m      <p>Hello Abhishek Verma,</p>[39m
+[32m      <p>Thank you for registering. Please click the button below to verify your email address and activate your account:</p>[39m
+[32m      <div style="text-align: center; margin: 30px 0;">[39m
+[32m        <a href="http://localhost:5173/verify-email?token=68572e72139bd05902c870bb854b1a012bfbb4cddd0ec4daca09c0e3af80282b" style="background-color: #4A90E2; color: white; padding: 12px 24px; text-decoration: none; border-radius: 5px; font-weight: bold;">Verify Email Address</a>[39m
+[32m      </div>[39m
+[32m      <p>Or copy and paste this URL into your browser:</p>[39m
+[32m      <p style="word-break: break-all; color: #888;">http://localhost:5173/verify-email?token=68572e72139bd05902c870bb854b1a012bfbb4cddd0ec4daca09c0e3af80282b</p>[39m
+[32m      <hr style="border: none; border-top: 1px solid #e0e0e0; margin: 20px 0;">[39m
+[32m      <p style="font-size: 12px; color: #888; text-align: center;">This is an automated message. Please do not reply directly to this email.</p>[39m
+[32m    </div>[39m
+[32m  [39m
+[32m      BODY (TEXT): Hello Abhishek Verma,[39m
+
+[32mPlease verify your email by opening this URL: http://localhost:5173/verify-email?token=68572e72139bd05902c870bb854b1a012bfbb4cddd0ec4daca09c0e3af80282b[39m
+[32m    [39m
+[2026-06-30 13:43:33:4333] [[32minfo[39m]: [32mSocket connected: 3U7oPjK8cygfYzEnAAAB[39m
+[2026-06-30 13:43:33:4333] [[32minfo[39m]: [32mSocket 3U7oPjK8cygfYzEnAAAB mapped to User 6a437a9efd6823f866cd76cf[39m
+[2026-06-30 13:52:06:526] [[32minfo[39m]: [32mSocket disconnected: 3U7oPjK8cygfYzEnAAAB[39m
+[2026-06-30 13:52:06:526] [[32minfo[39m]: [32mSocket connected: 3l-UnQj56FWNSiikAAAE[39m
+[2026-06-30 13:52:06:526] [[32minfo[39m]: [32mSocket 3l-UnQj56FWNSiikAAAE mapped to User 6a437a9efd6823f866cd76cf[39m
+[2026-06-30 13:56:41:5641] [[32minfo[39m]: [32mSocket disconnected: 3l-UnQj56FWNSiikAAAE[39m
+[2026-06-30 13:56:58:5658] [[32minfo[39m]: [32mSocket connected: cpb2-Q7q8dPsX4uAAAAG[39m
+[2026-06-30 13:56:58:5658] [[32minfo[39m]: [32mSocket cpb2-Q7q8dPsX4uAAAAG mapped to User 6a437a9efd6823f866cd76cf[39m
+[2026-06-30 14:00:00:00] [[32minfo[39m]: [32mRunning SLA Expiry & Auto-Escalation Checks...[39m
+[2026-06-30 14:00:00:00] [[32minfo[39m]: [32mNo overdue complaints found.[39m
+[2026-06-30 14:02:49:249] [[32minfo[39m]: [32mMongoDB Connected: 127.0.0.1[39m
+[2026-06-30 14:02:49:249] [[32minfo[39m]: [32mClearing database collections...[39m
+[2026-06-30 14:02:49:249] [[32minfo[39m]: [32mDatabase cleared. Starting seed process...[39m
+[2026-06-30 14:02:49:249] [[32minfo[39m]: [32mSeeding default Settings...[39m
+[2026-06-30 14:02:49:249] [[32minfo[39m]: [32mSeeded 4 system settings.[39m
+[2026-06-30 14:02:49:249] [[32minfo[39m]: [32mSeeding complaint Categories...[39m
+[2026-06-30 14:02:49:249] [[32minfo[39m]: [32mSeeded 5 categories.[39m
+[2026-06-30 14:02:49:249] [[32minfo[39m]: [32mSeeding Admins...[39m
+[2026-06-30 14:02:49:249] [[32minfo[39m]: [32mSeeded 2 administrators.[39m
+[2026-06-30 14:02:49:249] [[32minfo[39m]: [32mSeeding Residents...[39m
+[2026-06-30 14:02:49:249] [[32minfo[39m]: [32mSeeded 3 residents.[39m
+[2026-06-30 14:02:49:249] [[32minfo[39m]: [32mSeeding Staff Users & profiles...[39m
+[2026-06-30 14:02:50:250] [[32minfo[39m]: [32mSeeded 5 staff specialty profiles.[39m
+[2026-06-30 14:02:50:250] [[32minfo[39m]: [32mSeeding initial Notices...[39m
+[2026-06-30 14:02:50:250] [[32minfo[39m]: [32mSeeded 2 notices.[39m
+[2026-06-30 14:02:50:250] [[32minfo[39m]: [32mSeeding initial Complaints...[39m
+[2026-06-30 14:02:50:250] [[32minfo[39m]: [32mSeeded 2 complaints and history records.[39m
+[2026-06-30 14:03:03:33] [[33mwarn[39m]: [33mCloudinary credentials missing or mock. Falling back to local disk storage in ./uploads[39m
+[2026-06-30 14:03:03:33] [[32minfo[39m]: [32mSLA Check Cron Job Scheduled.[39m
+[2026-06-30 14:03:03:33] [[32minfo[39m]: [32mServer running in development mode on port 5000[39m
+[2026-06-30 14:03:03:33] [[32minfo[39m]: [32mMongoDB Connected: 127.0.0.1[39m
+[2026-06-30 14:03:59:359] [[31merror[39m]: [31mError: Not authorized to access this route[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/middlewares/authMiddleware.js:22:17[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at Function.handle (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-06-30 14:03:59:359] [[31merror[39m]: [31mError: Not authorized to access this route[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/middlewares/authMiddleware.js:22:17[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at Function.handle (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-06-30 14:03:59:359] [[31merror[39m]: [31mError: Refresh token is required[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/controllers/authController.js:331:17[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at Function.handle (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-06-30 14:03:59:359] [[31merror[39m]: [31mError: Refresh token is required[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/controllers/authController.js:331:17[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at Function.handle (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-06-30 14:05:21:521] [[31merror[39m]: [31mError: Invalid credentials[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/controllers/authController.js:95:17[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[2026-06-30 14:05:21:521] [[31merror[39m]: [31mError: Refresh token is required[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/controllers/authController.js:331:17[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at Function.handle (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-06-30 14:06:50:650] [[31merror[39m]: [31mError: Invalid credentials[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/controllers/authController.js:95:17[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[2026-06-30 14:06:50:650] [[31merror[39m]: [31mError: Refresh token is required[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/controllers/authController.js:331:17[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at Function.handle (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-06-30 14:06:59:659] [[31merror[39m]: [31mError: Invalid credentials[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/controllers/authController.js:95:17[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[2026-06-30 14:06:59:659] [[31merror[39m]: [31mError: Refresh token is required[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/controllers/authController.js:331:17[39m
+[31m    at file:///D:/anti_gravity_workspace/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at Function.handle (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at Function.process_params (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (D:\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-06-30 14:09:00:90] [[32minfo[39m]: [32m[MOCK EMAIL SENT][39m
+[32m      TO: kd@gmail.com[39m
+[32m      SUBJECT: Verify Your Email Address - Society Tracker[39m
+[32m      BODY (HTML): [39m
+[32m    <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px; border: 1px solid #e0e0e0; border-radius: 8px;">[39m
+[32m      <h2 style="color: #4A90E2; text-align: center;">Welcome to Society Maintenance Tracker</h2>[39m
+[32m      <p>Hello Kundan,</p>[39m
+[32m      <p>Thank you for registering. Please click the button below to verify your email address and activate your account:</p>[39m
+[32m      <div style="text-align: center; margin: 30px 0;">[39m
+[32m        <a href="http://localhost:5173/verify-email?token=234aefbe91f2400f056b649f2affafae287a330f7f19210d3165447f2908a960" style="background-color: #4A90E2; color: white; padding: 12px 24px; text-decoration: none; border-radius: 5px; font-weight: bold;">Verify Email Address</a>[39m
+[32m      </div>[39m
+[32m      <p>Or copy and paste this URL into your browser:</p>[39m
+[32m      <p style="word-break: break-all; color: #888;">http://localhost:5173/verify-email?token=234aefbe91f2400f056b649f2affafae287a330f7f19210d3165447f2908a960</p>[39m
+[32m      <hr style="border: none; border-top: 1px solid #e0e0e0; margin: 20px 0;">[39m
+[32m      <p style="font-size: 12px; color: #888; text-align: center;">This is an automated message. Please do not reply directly to this email.</p>[39m
+[32m    </div>[39m
+[32m  [39m
+[32m      BODY (TEXT): Hello Kundan,[39m
+
+[32mPlease verify your email by opening this URL: http://localhost:5173/verify-email?token=234aefbe91f2400f056b649f2affafae287a330f7f19210d3165447f2908a960[39m
+[32m    [39m
+[2026-06-30 14:09:56:956] [[32minfo[39m]: [32mSocket connected: Ex_1QnKGBi9e6bDXAAAB[39m
+[2026-06-30 14:09:56:956] [[32minfo[39m]: [32mSocket Ex_1QnKGBi9e6bDXAAAB mapped to User 6a4380a474d26338c2ac43be[39m
+[2026-06-30 14:12:41:1241] [[32minfo[39m]: [32mSocket disconnected: Ex_1QnKGBi9e6bDXAAAB[39m
+[2026-06-30 14:12:43:1243] [[33mwarn[39m]: [33mCloudinary credentials missing or mock. Falling back to local disk storage in ./uploads[39m
+[2026-06-30 14:12:44:1244] [[32minfo[39m]: [32mSLA Check Cron Job Scheduled.[39m
+[2026-06-30 14:12:44:1244] [[32minfo[39m]: [32mServer running in development mode on port 5000[39m
+[2026-06-30 14:12:44:1244] [[32minfo[39m]: [32mMongoDB Connected: 127.0.0.1[39m
+[2026-06-30 14:58:03:583] [[32minfo[39m]: [32mMongoDB Connected: 127.0.0.1[39m
+[2026-06-30 14:58:03:583] [[32minfo[39m]: [32mClearing database collections...[39m
+[2026-06-30 14:58:03:583] [[32minfo[39m]: [32mDatabase cleared. Starting seed process...[39m
+[2026-06-30 14:58:03:583] [[32minfo[39m]: [32mSeeding default Settings...[39m
+[2026-06-30 14:58:03:583] [[32minfo[39m]: [32mSeeded 4 system settings.[39m
+[2026-06-30 14:58:03:583] [[32minfo[39m]: [32mSeeding complaint Categories...[39m
+[2026-06-30 14:58:03:583] [[32minfo[39m]: [32mSeeded 5 categories.[39m
+[2026-06-30 14:58:03:583] [[32minfo[39m]: [32mSeeding Admins...[39m
+[2026-06-30 14:58:04:584] [[32minfo[39m]: [32mSeeded 2 administrators.[39m
+[2026-06-30 14:58:04:584] [[32minfo[39m]: [32mSeeding Residents...[39m
+[2026-06-30 14:58:04:584] [[32minfo[39m]: [32mSeeded 3 residents.[39m
+[2026-06-30 14:58:04:584] [[32minfo[39m]: [32mSeeding Staff Users & profiles...[39m
+[2026-06-30 14:58:04:584] [[32minfo[39m]: [32mSeeded 5 staff specialty profiles.[39m
+[2026-06-30 14:58:04:584] [[32minfo[39m]: [32mSeeding initial Notices...[39m
+[2026-06-30 14:58:04:584] [[32minfo[39m]: [32mSeeded 2 notices.[39m
+[2026-06-30 14:58:04:584] [[32minfo[39m]: [32mSeeding initial Complaints...[39m
+[2026-06-30 14:58:04:584] [[32minfo[39m]: [32mSeeded 2 complaints and history records.[39m
+[2026-06-30 14:58:15:5815] [[33mwarn[39m]: [33mCloudinary credentials missing or mock. Falling back to local disk storage in ./uploads[39m
+[2026-06-30 14:58:17:5817] [[32minfo[39m]: [32mSLA Check Cron Job Scheduled.[39m
+[2026-06-30 14:58:17:5817] [[32minfo[39m]: [32mServer running in development mode on port 5000[39m
+[2026-06-30 14:58:17:5817] [[32minfo[39m]: [32mMongoDB Connected: 127.0.0.1[39m
+[2026-06-30 15:00:00:00] [[32minfo[39m]: [32mRunning SLA Expiry & Auto-Escalation Checks...[39m
+[2026-06-30 15:00:00:00] [[32minfo[39m]: [32mNo overdue complaints found.[39m
+[2026-06-30 15:00:22:022] [[31merror[39m]: [31mError: Not authorized to access this route[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/Society%20Maintenance/anti_gravity_workspace/backend/middlewares/authMiddleware.js:22:17[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/Society%20Maintenance/anti_gravity_workspace/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at router.handle (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-06-30 15:00:22:022] [[31merror[39m]: [31mError: Not authorized to access this route[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/Society%20Maintenance/anti_gravity_workspace/backend/middlewares/authMiddleware.js:22:17[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/Society%20Maintenance/anti_gravity_workspace/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at router.handle (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\Society Maintenance\anti_gravity_workspace\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-06-30 15:03:29:329] [[33mwarn[39m]: [33mCloudinary credentials missing or mock. Falling back to local disk storage in ./uploads[39m
+[2026-06-30 15:03:30:330] [[32minfo[39m]: [32mSLA Check Cron Job Scheduled.[39m
+[2026-06-30 15:03:30:330] [[32minfo[39m]: [32mServer running in development mode on port 5000[39m
+[2026-06-30 15:03:30:330] [[32minfo[39m]: [32mMongoDB Connected: 127.0.0.1[39m
+[2026-06-30 22:54:22:5422] [[32minfo[39m]: [32mMongoDB Connected: 127.0.0.1[39m
+[2026-06-30 22:54:22:5422] [[32minfo[39m]: [32mClearing database collections...[39m
+[2026-06-30 22:54:22:5422] [[32minfo[39m]: [32mDatabase cleared. Starting seed process...[39m
+[2026-06-30 22:54:22:5422] [[32minfo[39m]: [32mSeeding default Settings...[39m
+[2026-06-30 22:54:22:5422] [[32minfo[39m]: [32mSeeded 4 system settings.[39m
+[2026-06-30 22:54:22:5422] [[32minfo[39m]: [32mSeeding complaint Categories...[39m
+[2026-06-30 22:54:22:5422] [[32minfo[39m]: [32mSeeded 5 categories.[39m
+[2026-06-30 22:54:22:5422] [[32minfo[39m]: [32mSeeding Admins...[39m
+[2026-06-30 22:54:22:5422] [[32minfo[39m]: [32mSeeded 2 administrators.[39m
+[2026-06-30 22:54:22:5422] [[32minfo[39m]: [32mSeeding Residents...[39m
+[2026-06-30 22:54:23:5423] [[32minfo[39m]: [32mSeeded 3 residents.[39m
+[2026-06-30 22:54:23:5423] [[32minfo[39m]: [32mSeeding Staff Users & profiles...[39m
+[2026-06-30 22:54:23:5423] [[32minfo[39m]: [32mSeeded 5 staff specialty profiles.[39m
+[2026-06-30 22:54:23:5423] [[32minfo[39m]: [32mSeeding initial Notices...[39m
+[2026-06-30 22:54:23:5423] [[32minfo[39m]: [32mSeeded 2 notices.[39m
+[2026-06-30 22:54:23:5423] [[32minfo[39m]: [32mSeeding initial Complaints...[39m
+[2026-06-30 22:54:23:5423] [[32minfo[39m]: [32mSeeded 2 complaints and history records.[39m
+[2026-06-30 22:56:28:5628] [[32minfo[39m]: [32mMongoDB Connected: 127.0.0.1[39m
+[2026-06-30 22:56:28:5628] [[32minfo[39m]: [32mClearing database collections...[39m
+[2026-06-30 22:56:28:5628] [[32minfo[39m]: [32mDatabase cleared. Starting seed process...[39m
+[2026-06-30 22:56:28:5628] [[32minfo[39m]: [32mSeeding default Settings...[39m
+[2026-06-30 22:56:28:5628] [[32minfo[39m]: [32mSeeded 4 system settings.[39m
+[2026-06-30 22:56:28:5628] [[32minfo[39m]: [32mSeeding complaint Categories...[39m
+[2026-06-30 22:56:28:5628] [[32minfo[39m]: [32mSeeded 5 categories.[39m
+[2026-06-30 22:56:28:5628] [[32minfo[39m]: [32mSeeding Admins...[39m
+[2026-06-30 22:56:28:5628] [[32minfo[39m]: [32mSeeded 2 administrators.[39m
+[2026-06-30 22:56:28:5628] [[32minfo[39m]: [32mSeeding Residents...[39m
+[2026-06-30 22:56:29:5629] [[32minfo[39m]: [32mSeeded 3 residents.[39m
+[2026-06-30 22:56:29:5629] [[32minfo[39m]: [32mSeeding Staff Users & profiles...[39m
+[2026-06-30 22:56:29:5629] [[32minfo[39m]: [32mSeeded 5 staff specialty profiles.[39m
+[2026-06-30 22:56:29:5629] [[32minfo[39m]: [32mSeeding initial Notices...[39m
+[2026-06-30 22:56:29:5629] [[32minfo[39m]: [32mSeeded 2 notices.[39m
+[2026-06-30 22:56:29:5629] [[32minfo[39m]: [32mSeeding initial Complaints...[39m
+[2026-06-30 22:56:29:5629] [[32minfo[39m]: [32mSeeded 2 complaints and history records.[39m
+[2026-06-30 22:56:38:5638] [[33mwarn[39m]: [33mCloudinary credentials missing or mock. Falling back to local disk storage in ./uploads[39m
+[2026-06-30 22:56:39:5639] [[32minfo[39m]: [32mSLA Check Cron Job Scheduled.[39m
+[2026-06-30 22:56:39:5639] [[32minfo[39m]: [32mServer running in development mode on port 5000[39m
+[2026-06-30 22:56:39:5639] [[32minfo[39m]: [32mMongoDB Connected: 127.0.0.1[39m
+[2026-06-30 22:59:26:5926] [[31merror[39m]: [31mError: Not authorized to access this route[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/authMiddleware.js:22:17[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at router.handle (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-06-30 22:59:26:5926] [[31merror[39m]: [31mError: Not authorized to access this route[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/authMiddleware.js:22:17[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at router.handle (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-06-30 22:59:26:5926] [[31merror[39m]: [31mError: Refresh token is required[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/controllers/authController.js:331:17[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at router.handle (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-06-30 22:59:26:5926] [[31merror[39m]: [31mError: Refresh token is required[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/controllers/authController.js:331:17[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at router.handle (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-06-30 23:00:00:00] [[32minfo[39m]: [32mRunning SLA Expiry & Auto-Escalation Checks...[39m
+[2026-06-30 23:00:00:00] [[32minfo[39m]: [32mNo overdue complaints found.[39m
+[2026-06-30 23:06:19:619] [[32minfo[39m]: [32m[MOCK EMAIL SENT][39m
+[32m      TO: ab123@gmail.com[39m
+[32m      SUBJECT: Verify Your Email Address - Society Tracker[39m
+[32m      BODY (HTML): [39m
+[32m    <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px; border: 1px solid #e0e0e0; border-radius: 8px;">[39m
+[32m      <h2 style="color: #4A90E2; text-align: center;">Welcome to Society Maintenance Tracker</h2>[39m
+[32m      <p>Hello Alice,</p>[39m
+[32m      <p>Thank you for registering. Please click the button below to verify your email address and activate your account:</p>[39m
+[32m      <div style="text-align: center; margin: 30px 0;">[39m
+[32m        <a href="http://localhost:5173/verify-email?token=8abf8f37396f4b99f6e5061bf3ade961bf6c9c0242caefa82adfd56f920f3c29" style="background-color: #4A90E2; color: white; padding: 12px 24px; text-decoration: none; border-radius: 5px; font-weight: bold;">Verify Email Address</a>[39m
+[32m      </div>[39m
+[32m      <p>Or copy and paste this URL into your browser:</p>[39m
+[32m      <p style="word-break: break-all; color: #888;">http://localhost:5173/verify-email?token=8abf8f37396f4b99f6e5061bf3ade961bf6c9c0242caefa82adfd56f920f3c29</p>[39m
+[32m      <hr style="border: none; border-top: 1px solid #e0e0e0; margin: 20px 0;">[39m
+[32m      <p style="font-size: 12px; color: #888; text-align: center;">This is an automated message. Please do not reply directly to this email.</p>[39m
+[32m    </div>[39m
+[32m  [39m
+[32m      BODY (TEXT): Hello Alice,[39m
+
+[32mPlease verify your email by opening this URL: http://localhost:5173/verify-email?token=8abf8f37396f4b99f6e5061bf3ade961bf6c9c0242caefa82adfd56f920f3c29[39m
+[32m    [39m
+[2026-06-30 23:07:55:755] [[32minfo[39m]: [32mSocket connected: iNiI-wlCB7hbirTVAAAB[39m
+[2026-06-30 23:07:55:755] [[32minfo[39m]: [32mSocket iNiI-wlCB7hbirTVAAAB mapped to User 6a43fe9344a31744eeca4a2f[39m
+[2026-06-30 23:20:03:203] [[32minfo[39m]: [32mSocket disconnected: iNiI-wlCB7hbirTVAAAB[39m
+[2026-06-30 23:47:38:4738] [[32minfo[39m]: [32mMongoDB Connected: 127.0.0.1[39m
+[2026-06-30 23:47:38:4738] [[32minfo[39m]: [32mClearing database collections...[39m
+[2026-06-30 23:47:38:4738] [[32minfo[39m]: [32mDatabase cleared. Starting seed process...[39m
+[2026-06-30 23:47:38:4738] [[32minfo[39m]: [32mSeeding default Settings...[39m
+[2026-06-30 23:47:38:4738] [[32minfo[39m]: [32mSeeded 4 system settings.[39m
+[2026-06-30 23:47:38:4738] [[32minfo[39m]: [32mSeeding complaint Categories...[39m
+[2026-06-30 23:47:38:4738] [[32minfo[39m]: [32mSeeded 5 categories.[39m
+[2026-06-30 23:47:38:4738] [[32minfo[39m]: [32mSeeding Admins...[39m
+[2026-06-30 23:47:38:4738] [[32minfo[39m]: [32mSeeded 2 administrators.[39m
+[2026-06-30 23:47:38:4738] [[32minfo[39m]: [32mSeeding Residents...[39m
+[2026-06-30 23:47:38:4738] [[32minfo[39m]: [32mSeeded 3 residents.[39m
+[2026-06-30 23:47:38:4738] [[32minfo[39m]: [32mSeeding Staff Users & profiles...[39m
+[2026-06-30 23:47:39:4739] [[32minfo[39m]: [32mSeeded 5 staff specialty profiles.[39m
+[2026-06-30 23:47:39:4739] [[32minfo[39m]: [32mSeeding initial Notices...[39m
+[2026-06-30 23:47:39:4739] [[32minfo[39m]: [32mSeeded 2 notices.[39m
+[2026-06-30 23:47:39:4739] [[32minfo[39m]: [32mSeeding initial Complaints...[39m
+[2026-06-30 23:47:39:4739] [[32minfo[39m]: [32mSeeded 2 complaints and history records.[39m
+[2026-06-30 23:47:50:4750] [[33mwarn[39m]: [33mCloudinary credentials missing or mock. Falling back to local disk storage in ./uploads[39m
+[2026-06-30 23:47:53:4753] [[32minfo[39m]: [32mSLA Check Cron Job Scheduled.[39m
+[2026-06-30 23:47:53:4753] [[32minfo[39m]: [32mServer running in development mode on port 5000[39m
+[2026-06-30 23:47:53:4753] [[32minfo[39m]: [32mMongoDB Connected: 127.0.0.1[39m
+[2026-06-30 23:50:06:506] [[31merror[39m]: [31mError: Not authorized to access this route[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/authMiddleware.js:22:17[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at router.handle (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-06-30 23:50:06:506] [[31merror[39m]: [31mError: Not authorized to access this route[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/authMiddleware.js:22:17[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at router.handle (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-06-30 23:50:06:506] [[31merror[39m]: [31mError: Invalid refresh token[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/controllers/authController.js:339:19[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)[39m
+[2026-06-30 23:50:06:506] [[31merror[39m]: [31mError: Invalid refresh token[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/controllers/authController.js:339:19[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)[39m
+[2026-06-30 23:50:31:5031] [[31merror[39m]: [31mError: Invalid credentials[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/controllers/authController.js:95:17[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)[39m
+[2026-06-30 23:50:31:5031] [[31merror[39m]: [31mError: Invalid refresh token[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/controllers/authController.js:339:19[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)[39m
+[2026-06-30 23:51:12:5112] [[32minfo[39m]: [32m[MOCK EMAIL SENT][39m
+[32m      TO: ab123@gmail.com[39m
+[32m      SUBJECT: Verify Your Email Address - Society Tracker[39m
+[32m      BODY (HTML): [39m
+[32m    <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px; border: 1px solid #e0e0e0; border-radius: 8px;">[39m
+[32m      <h2 style="color: #4A90E2; text-align: center;">Welcome to Society Maintenance Tracker</h2>[39m
+[32m      <p>Hello Alice,</p>[39m
+[32m      <p>Thank you for registering. Please click the button below to verify your email address and activate your account:</p>[39m
+[32m      <div style="text-align: center; margin: 30px 0;">[39m
+[32m        <a href="http://localhost:5173/verify-email?token=7293cb189546225fa7dee4dd3a1e97e4818a25a19c81bee586c1c95551e6af55" style="background-color: #4A90E2; color: white; padding: 12px 24px; text-decoration: none; border-radius: 5px; font-weight: bold;">Verify Email Address</a>[39m
+[32m      </div>[39m
+[32m      <p>Or copy and paste this URL into your browser:</p>[39m
+[32m      <p style="word-break: break-all; color: #888;">http://localhost:5173/verify-email?token=7293cb189546225fa7dee4dd3a1e97e4818a25a19c81bee586c1c95551e6af55</p>[39m
+[32m      <hr style="border: none; border-top: 1px solid #e0e0e0; margin: 20px 0;">[39m
+[32m      <p style="font-size: 12px; color: #888; text-align: center;">This is an automated message. Please do not reply directly to this email.</p>[39m
+[32m    </div>[39m
+[32m  [39m
+[32m      BODY (TEXT): Hello Alice,[39m
+
+[32mPlease verify your email by opening this URL: http://localhost:5173/verify-email?token=7293cb189546225fa7dee4dd3a1e97e4818a25a19c81bee586c1c95551e6af55[39m
+[32m    [39m
+[2026-06-30 23:51:37:5137] [[32minfo[39m]: [32mSocket connected: txGKUUdRr2wL6yetAAAB[39m
+[2026-06-30 23:51:37:5137] [[32minfo[39m]: [32mSocket txGKUUdRr2wL6yetAAAB mapped to User 6a4409180e10e81fa676f383[39m
+[2026-06-30 23:53:38:5338] [[32minfo[39m]: [32mSocket disconnected: txGKUUdRr2wL6yetAAAB[39m
+[2026-07-01 10:04:59:459] [[32minfo[39m]: [32mMongoDB Connected: 127.0.0.1[39m
+[2026-07-01 10:04:59:459] [[32minfo[39m]: [32mClearing database collections...[39m
+[2026-07-01 10:05:00:50] [[32minfo[39m]: [32mDatabase cleared. Starting seed process...[39m
+[2026-07-01 10:05:00:50] [[32minfo[39m]: [32mSeeding default Settings...[39m
+[2026-07-01 10:05:00:50] [[32minfo[39m]: [32mSeeded 4 system settings.[39m
+[2026-07-01 10:05:00:50] [[32minfo[39m]: [32mSeeding complaint Categories...[39m
+[2026-07-01 10:05:00:50] [[32minfo[39m]: [32mSeeded 5 categories.[39m
+[2026-07-01 10:05:00:50] [[32minfo[39m]: [32mSeeding Admins...[39m
+[2026-07-01 10:05:00:50] [[32minfo[39m]: [32mSeeded 2 administrators.[39m
+[2026-07-01 10:05:00:50] [[32minfo[39m]: [32mSeeding Residents...[39m
+[2026-07-01 10:05:00:50] [[32minfo[39m]: [32mSeeded 3 residents.[39m
+[2026-07-01 10:05:00:50] [[32minfo[39m]: [32mSeeding Staff Users & profiles...[39m
+[2026-07-01 10:05:01:51] [[32minfo[39m]: [32mSeeded 5 staff specialty profiles.[39m
+[2026-07-01 10:05:01:51] [[32minfo[39m]: [32mSeeding initial Notices...[39m
+[2026-07-01 10:05:01:51] [[32minfo[39m]: [32mSeeded 2 notices.[39m
+[2026-07-01 10:05:01:51] [[32minfo[39m]: [32mSeeding initial Complaints...[39m
+[2026-07-01 10:05:01:51] [[32minfo[39m]: [32mSeeded 2 complaints and history records.[39m
+[2026-07-01 10:05:12:512] [[33mwarn[39m]: [33mCloudinary credentials missing or mock. Falling back to local disk storage in ./uploads[39m
+[2026-07-01 10:05:16:516] [[32minfo[39m]: [32mSLA Check Cron Job Scheduled.[39m
+[2026-07-01 10:05:16:516] [[32minfo[39m]: [32mServer running in development mode on port 5000[39m
+[2026-07-01 10:05:16:516] [[32minfo[39m]: [32mMongoDB Connected: 127.0.0.1[39m
+[2026-07-01 10:09:56:956] [[31merror[39m]: [31mError: Not authorized to access this route[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/authMiddleware.js:22:17[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at router.handle (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-07-01 10:09:56:956] [[31merror[39m]: [31mError: Not authorized to access this route[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/authMiddleware.js:22:17[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at router.handle (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-07-01 10:09:56:956] [[31merror[39m]: [31mError: Invalid refresh token[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/controllers/authController.js:339:19[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)[39m
+[2026-07-01 10:09:56:956] [[31merror[39m]: [31mError: Invalid refresh token[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/controllers/authController.js:339:19[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)[39m
+[2026-07-01 10:11:02:112] [[32minfo[39m]: [32m[MOCK EMAIL SENT][39m
+[32m      TO: ab1234@gmail.com[39m
+[32m      SUBJECT: Verify Your Email Address - Society Tracker[39m
+[32m      BODY (HTML): [39m
+[32m    <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px; border: 1px solid #e0e0e0; border-radius: 8px;">[39m
+[32m      <h2 style="color: #4A90E2; text-align: center;">Welcome to Society Maintenance Tracker</h2>[39m
+[32m      <p>Hello Alice,</p>[39m
+[32m      <p>Thank you for registering. Please click the button below to verify your email address and activate your account:</p>[39m
+[32m      <div style="text-align: center; margin: 30px 0;">[39m
+[32m        <a href="http://localhost:5173/verify-email?token=a57f183bad46f57d24d5aacf21995159a2fd7202ad017caea42d9900f147f783" style="background-color: #4A90E2; color: white; padding: 12px 24px; text-decoration: none; border-radius: 5px; font-weight: bold;">Verify Email Address</a>[39m
+[32m      </div>[39m
+[32m      <p>Or copy and paste this URL into your browser:</p>[39m
+[32m      <p style="word-break: break-all; color: #888;">http://localhost:5173/verify-email?token=a57f183bad46f57d24d5aacf21995159a2fd7202ad017caea42d9900f147f783</p>[39m
+[32m      <hr style="border: none; border-top: 1px solid #e0e0e0; margin: 20px 0;">[39m
+[32m      <p style="font-size: 12px; color: #888; text-align: center;">This is an automated message. Please do not reply directly to this email.</p>[39m
+[32m    </div>[39m
+[32m  [39m
+[32m      BODY (TEXT): Hello Alice,[39m
+
+[32mPlease verify your email by opening this URL: http://localhost:5173/verify-email?token=a57f183bad46f57d24d5aacf21995159a2fd7202ad017caea42d9900f147f783[39m
+[32m    [39m
+[2026-07-01 10:11:07:117] [[31merror[39m]: [31mError: Invalid credentials[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/controllers/authController.js:95:17[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)[39m
+[2026-07-01 10:11:07:117] [[31merror[39m]: [31mError: Invalid refresh token[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/controllers/authController.js:339:19[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)[39m
+[2026-07-01 10:11:26:1126] [[32minfo[39m]: [32mSocket connected: pwuSVMoz0srXc9diAAAB[39m
+[2026-07-01 10:11:26:1126] [[32minfo[39m]: [32mSocket pwuSVMoz0srXc9diAAAB mapped to User 6a449a5ebbdad57529bf97f1[39m
+[2026-07-01 10:26:22:2622] [[32minfo[39m]: [32mSocket disconnected: pwuSVMoz0srXc9diAAAB[39m
+[2026-07-01 10:29:06:296] [[32minfo[39m]: [32mSocket connected: eAOV2W4JzSCbTyNOAAAD[39m
+[2026-07-01 10:29:07:297] [[32minfo[39m]: [32mSocket eAOV2W4JzSCbTyNOAAAD mapped to User 6a449a5ebbdad57529bf97f1[39m
+[2026-07-01 10:29:07:297] [[31merror[39m]: [31mError: Not authorized to access this route[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/authMiddleware.js:22:17[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at router.handle (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/node_modules/express-rate-limit/dist/index.mjs:779:7[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)[39m
+[2026-07-01 10:36:07:367] [[32minfo[39m]: [32mSocket disconnected: eAOV2W4JzSCbTyNOAAAD[39m
+[2026-07-01 10:57:18:5718] [[31merror[39m]: [31mError: Not authorized to access this route[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/authMiddleware.js:22:17[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at router.handle (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/node_modules/express-rate-limit/dist/index.mjs:779:7[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)[39m
+[2026-07-02 00:22:13:2213] [[32minfo[39m]: [32mMongoDB Connected: 127.0.0.1[39m
+[2026-07-02 00:22:13:2213] [[32minfo[39m]: [32mClearing database collections...[39m
+[2026-07-02 00:22:13:2213] [[32minfo[39m]: [32mDatabase cleared. Starting seed process...[39m
+[2026-07-02 00:22:13:2213] [[32minfo[39m]: [32mSeeding default Settings...[39m
+[2026-07-02 00:22:13:2213] [[32minfo[39m]: [32mSeeded 4 system settings.[39m
+[2026-07-02 00:22:13:2213] [[32minfo[39m]: [32mSeeding complaint Categories...[39m
+[2026-07-02 00:22:13:2213] [[32minfo[39m]: [32mSeeded 5 categories.[39m
+[2026-07-02 00:22:13:2213] [[32minfo[39m]: [32mSeeding Admins...[39m
+[2026-07-02 00:22:13:2213] [[32minfo[39m]: [32mSeeded 2 administrators.[39m
+[2026-07-02 00:22:13:2213] [[32minfo[39m]: [32mSeeding Residents...[39m
+[2026-07-02 00:22:13:2213] [[32minfo[39m]: [32mSeeded 3 residents.[39m
+[2026-07-02 00:22:13:2213] [[32minfo[39m]: [32mSeeding Staff Users & profiles...[39m
+[2026-07-02 00:22:14:2214] [[32minfo[39m]: [32mSeeded 5 staff specialty profiles.[39m
+[2026-07-02 00:22:14:2214] [[32minfo[39m]: [32mSeeding initial Notices...[39m
+[2026-07-02 00:22:14:2214] [[32minfo[39m]: [32mSeeded 2 notices.[39m
+[2026-07-02 00:22:14:2214] [[32minfo[39m]: [32mSeeding initial Complaints...[39m
+[2026-07-02 00:22:14:2214] [[32minfo[39m]: [32mSeeded 2 complaints and history records.[39m
+[2026-07-02 00:22:37:2237] [[33mwarn[39m]: [33mCloudinary credentials missing or mock. Falling back to local disk storage in ./uploads[39m
+[2026-07-02 00:22:38:2238] [[32minfo[39m]: [32mSLA Check Cron Job Scheduled.[39m
+[2026-07-02 00:22:38:2238] [[32minfo[39m]: [32mServer running in development mode on port 5000[39m
+[2026-07-02 00:22:38:2238] [[32minfo[39m]: [32mMongoDB Connected: 127.0.0.1[39m
+[2026-07-02 00:36:04:364] [[31merror[39m]: [31mError: Not authorized to access this route[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/authMiddleware.js:22:17[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at router.handle (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-07-02 00:36:04:364] [[31merror[39m]: [31mError: Not authorized to access this route[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/authMiddleware.js:22:17[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:149:13)[39m
+[31m    at Route.dispatch (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\route.js:119:3)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:284:15[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at router.handle (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[2026-07-02 00:36:04:364] [[31merror[39m]: [31mError: Invalid refresh token[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/controllers/authController.js:339:19[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)[39m
+[2026-07-02 00:36:04:364] [[31merror[39m]: [31mError: Invalid refresh token[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/controllers/authController.js:339:19[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)[39m
+[2026-07-02 00:36:57:3657] [[32minfo[39m]: [32m[MOCK EMAIL SENT][39m
+[32m      TO: ab1234@gmail.com[39m
+[32m      SUBJECT: Verify Your Email Address - Society Tracker[39m
+[32m      BODY (HTML): [39m
+[32m    <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px; border: 1px solid #e0e0e0; border-radius: 8px;">[39m
+[32m      <h2 style="color: #4A90E2; text-align: center;">Welcome to Society Maintenance Tracker</h2>[39m
+[32m      <p>Hello Alice,</p>[39m
+[32m      <p>Thank you for registering. Please click the button below to verify your email address and activate your account:</p>[39m
+[32m      <div style="text-align: center; margin: 30px 0;">[39m
+[32m        <a href="http://localhost:5173/verify-email?token=808adcf0d9e0a75aaab6fd210a384f5f16f8267a0dac3fce237729cc1f87802a" style="background-color: #4A90E2; color: white; padding: 12px 24px; text-decoration: none; border-radius: 5px; font-weight: bold;">Verify Email Address</a>[39m
+[32m      </div>[39m
+[32m      <p>Or copy and paste this URL into your browser:</p>[39m
+[32m      <p style="word-break: break-all; color: #888;">http://localhost:5173/verify-email?token=808adcf0d9e0a75aaab6fd210a384f5f16f8267a0dac3fce237729cc1f87802a</p>[39m
+[32m      <hr style="border: none; border-top: 1px solid #e0e0e0; margin: 20px 0;">[39m
+[32m      <p style="font-size: 12px; color: #888; text-align: center;">This is an automated message. Please do not reply directly to this email.</p>[39m
+[32m    </div>[39m
+[32m  [39m
+[32m      BODY (TEXT): Hello Alice,[39m
+
+[32mPlease verify your email by opening this URL: http://localhost:5173/verify-email?token=808adcf0d9e0a75aaab6fd210a384f5f16f8267a0dac3fce237729cc1f87802a[39m
+[32m    [39m
+[2026-07-02 00:37:14:3714] [[32minfo[39m]: [32mSocket connected: zzAcGlP6nsfvSTTxAAAB[39m
+[2026-07-02 00:37:14:3714] [[32minfo[39m]: [32mSocket zzAcGlP6nsfvSTTxAAAB mapped to User 6a456551ea5fcfd7abbb713b[39m
+[2026-07-02 00:47:02:472] [[32minfo[39m]: [32mReal-time notification sent to user 6a4561dd5c2384150be15387[39m
+[2026-07-02 00:47:02:472] [[32minfo[39m]: [32mReal-time notification sent to user 6a4561dd5c2384150be15388[39m
+[2026-07-02 00:47:02:472] [[32minfo[39m]: [32mBroadcasted event: complaint_created[39m
+[2026-07-02 00:51:47:5147] [[31merror[39m]: [31mError: Not authorized to access this route[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/authMiddleware.js:22:17[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/middlewares/asyncHandler.js:2:19[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at router.handle (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:175:3)[39m
+[31m    at router (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:47:12)[39m
+[31m    at Layer.handle [as handle_request] (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\layer.js:95:5)[39m
+[31m    at trim_prefix (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:328:13)[39m
+[31m    at C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:286:9[39m
+[31m    at router.process_params (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:346:12)[39m
+[31m    at next (C:\Users\anshi\OneDrive\Documents\SocioTrack\Society_Maintenance\backend\node_modules\express\lib\router\index.js:280:10)[39m
+[31m    at file:///C:/Users/anshi/OneDrive/Documents/SocioTrack/Society_Maintenance/backend/node_modules/express-rate-limit/dist/index.mjs:779:7[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)[39m
+[2026-07-02 00:51:49:5149] [[32minfo[39m]: [32mSocket disconnected: zzAcGlP6nsfvSTTxAAAB[39m
+[2026-07-02 00:53:16:5316] [[33mwarn[39m]: [33mCloudinary credentials missing or mock. Falling back to local disk storage in ./uploads[39m
+[2026-07-02 00:53:18:5318] [[32minfo[39m]: [32mSLA Check Cron Job Scheduled.[39m
+[2026-07-02 00:53:18:5318] [[32minfo[39m]: [32mServer running in development mode on port 5000[39m
+[2026-07-02 00:53:18:5318] [[32minfo[39m]: [32mMongoDB Connected: 127.0.0.1[39m
